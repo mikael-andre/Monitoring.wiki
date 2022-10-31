@@ -2,7 +2,7 @@
 This how-to aims to install Docker on Synology NAS
 ## 1. Package Center
 First of all, you need to install Docker package on your Synology NAS (DSM 7.1)
-* To do it, go to **Package Center** > **Docker** > Click on ** Install** button
+* To do it, go to **Package Center** > **Docker** > Click on **Install** button
 ## 2. Docker Group
 Once Docker package is installed, you need to create a group named **docker**
 * To do it, go to **Control Panel** > **User & Group** > Click on **Group** > Click on **Create**

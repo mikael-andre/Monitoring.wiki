@@ -1,7 +1,7 @@
 # HOWTO+Synology+DSM7+Portainer
 This how-to aims to install Portainer on Synology NAS
 ## 1. File Station
-First of all, you need to create a folder under **docker** shared folder
+First of all, you need to create a folder under **portainer** shared folder
 * To do it, go to **File Station** > **docker** > Click on **Create** button > Click on **Create folder** button
   * Name folder: `portainer`
   * The name of volume where my folders are created is `Volume1`. It's required to have this information.

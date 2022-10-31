@@ -4,7 +4,7 @@ This how-to aims to install Portainer on Synology NAS
 First of all, you need to create a folder under **docker** shared folder
 * To do it, go to **File Station** > **docker** > Click on **Create** button > Click on **Create folder** button
   * Name folder: `portainer`
-  * The name of volume where my folders are created is Volume1. It's required to have this information.
+  * The name of volume where my folders are created is `Volume1`. It's required to have this information.
 ## 2. CLI
 Once portainer folder is created, you need to install portainer using CLI command
 * To do it, access to your NAS with SSH access
@@ -18,7 +18,7 @@ Once portainer folder is created, you need to install portainer using CLI comman
       * `--restart=unless-stopped`: 
       * `--name="portainer"`: Name the container, `portainer`
       * `-v /var/run/docker.sock:/var/run/docker.sock`: Portainer needs to get access on Docker Socket.
-      * `-v /volume1/docker/portainer:/data`: In order to have persistant data, I mount portainer folder in Portainer container. As I said, my volume is Volume1. You need to adapt this.
+      * `-v /volume1/docker/portainer:/data`: In order to have persistant data, I mount portainer folder in Portainer container. As I said previously, my volume is `Volume1`. You need to adapt this.
       * `portainer/portainer-ee:latest`: Because I want to have all features, I use Business Edition. It's free up to 5 Docker instance. You can go to here to get license key: https://www.portainer.io/take-5
     * Portainer is now installed. Let's go to GUI!
 ## 3. GUI Access
